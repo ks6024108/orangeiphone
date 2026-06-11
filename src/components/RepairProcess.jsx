@@ -25,7 +25,7 @@ const steps = [
 
 export default function RepairProcess() {
   return (
-    <section className="py-32 bg-zinc-950">
+    <section id="process" className="py-32 bg-zinc-950">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-20">
           <span className="text-orange-500">REPAIR PROCESS</span>

@@ -20,7 +20,7 @@ export default function FAQ() {
   const [active, setActive] = useState(null);
 
   return (
-    <section className="py-32 bg-zinc-950">
+    <section id="faq" className="py-32 bg-zinc-950">
       <div className="max-w-4xl mx-auto px-6">
         <div className="text-center mb-16">
           <span className="text-orange-500">FAQ</span>

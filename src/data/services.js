@@ -1,47 +1,104 @@
 import {
   Smartphone,
   Battery,
+  PlugZap,
   Camera,
   Droplets,
-  Laptop,
+  Tablet,
+  Monitor,
+  Keyboard,
+  Cpu,
   Watch,
+  Download,
+  Database,
+  ScanFace,
+  Stethoscope,
 } from "lucide-react";
 
-export const services = [
+export const serviceCategories = [
   {
-    title: "Screen Replacement",
-    icon: Smartphone,
-    description:
-      "Cracked or damaged screens repaired with premium quality parts.",
+    title: "iPhone Repairs",
+    services: [
+      {
+        title: "Screen Replacement",
+        icon: Smartphone,
+      },
+      {
+        title: "Battery Replacement",
+        icon: Battery,
+      },
+      {
+        title: "Charging Issue Repair",
+        icon: PlugZap,
+      },
+      {
+        title: "Camera Repair",
+        icon: Camera,
+      },
+      {
+        title: "Water Damage Repair",
+        icon: Droplets,
+      },
+    ],
   },
 
   {
-    title: "Battery Replacement",
-    icon: Battery,
-    description: "Restore battery health and improve device performance.",
+    title: "iPad Repairs",
+    services: [
+      {
+        title: "Screen & Battery Repair",
+        icon: Tablet,
+      },
+    ],
   },
 
   {
-    title: "Camera Repair",
-    icon: Camera,
-    description: "Front and rear camera diagnostics and replacement.",
+    title: "MacBook Repairs",
+    services: [
+      {
+        title: "Screen Replacement",
+        icon: Monitor,
+      },
+      {
+        title: "Keyboard Repair",
+        icon: Keyboard,
+      },
+      {
+        title: "Motherboard Repair",
+        icon: Cpu,
+      },
+    ],
   },
 
   {
-    title: "Water Damage Repair",
-    icon: Droplets,
-    description: "Advanced cleaning and component-level repair.",
+    title: "Apple Watch Repairs",
+    services: [
+      {
+        title: "Apple Watch Repair",
+        icon: Watch,
+      },
+    ],
   },
 
   {
-    title: "MacBook Repair",
-    icon: Laptop,
-    description: "Screen, keyboard, motherboard and software repairs.",
-  },
-
-  {
-    title: "Apple Watch Repair",
-    icon: Watch,
-    description: "Display, battery and internal component repairs.",
+    title: "Software & Data Services",
+    services: [
+      {
+        title: "Software Installation",
+        icon: Download,
+      },
+      {
+        title: "Data Recovery & Backup",
+        icon: Database,
+      },
+      {
+        title: "Face ID & Touch ID Repair",
+        icon: ScanFace,
+      },
+      {
+        title: "Diagnostics & Troubleshooting",
+        icon: Stethoscope,
+      },
+    ],
   },
 ];

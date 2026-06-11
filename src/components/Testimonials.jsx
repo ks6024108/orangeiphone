@@ -2,23 +2,25 @@ import { Star } from "lucide-react";
 
 const reviews = [
   {
-    name: "Rahul Sharma",
+    name: "MK Shrakar",
     review:
-      "Excellent iPhone screen replacement service. Fast and professional.",
+      "I suddenly started getting restart problem in two minutes on iphone 15 pro. I want to apple authorized service center. He told me the cost was very high. Then I looked for orange mobile on line on google; it had very good review. Then I want to orange mobile where they repaired it just one hours and at a very low price. I am very happy thanks orange iphone repairs. !!!!!",
   },
   {
-    name: "Priya Gupta",
-    review: "MacBook issue solved within a few hours. Highly recommended.",
+    name: "Sumit Jhawar",
+    review:
+      "My iphone 16 pro had an overheating problem when it was on charging. I was very worried, then I went to a shop somewhere in jaipur. I was not satisfied with the conversation there. I then went to orange mobile the unlocked my iphone in front of me and gave me the proper solution. I would say this anyone in jaipur needing an iphone apple repair shold definitely visit orange mobile. Thanks Dinesh sir!!!",
   },
   {
-    name: "Amit Verma",
-    review: "Affordable pricing and very knowledgeable technicians.",
+    name: "Khushbu Verma",
+    review:
+      "The battery in my apple macbook pro went bad. Then I got the battery changed from Orange iphone repair. It's been over six months now. The battery has been replaced and is giving very good backup. And today My iphone 14 pro suddenly had the display turn green. Then Dinesh sir repaired the same display and gave it to me at very low price. I want to thanks Orange iphone repair.!!!",
   },
 ];
 
 export default function Testimonials() {
   return (
-    <section className="py-32">
+    <section id="reviews" className="py-32">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <span className="text-orange-500">TESTIMONIALS</span>

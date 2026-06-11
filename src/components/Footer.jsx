@@ -79,7 +79,7 @@ export default function Footer() {
                 <Phone size={18} className="text-orange-500 mt-1" />
 
                 <a href="tel:8952887999" className="text-zinc-400">
-                  089528 87999
+                  +9189528 87999
                 </a>
               </div>
 
@@ -128,7 +128,7 @@ export default function Footer() {
           </div>
 
           <a
-            href="YOUR_GOOGLE_PROFILE_LINK"
+            href="https://www.google.com/search?sca_esv=4a455b0f3ad2390b&sxsrf=ANbL-n5AsTU-0EYhNE5-AlKKWxbebPicSQ:1781069975097&kgmid=/g/11h12h8bmz&q=Orange+Mobile+Repairs&shem=rimspwouoe&shndl=30&source=sh/x/loc/uni/m1/1&kgs=75757687b2144139&utm_source=rimspwouoe,sh/x/loc/uni/m1/1"
             target="_blank"
             rel="noopener noreferrer"
             className="
